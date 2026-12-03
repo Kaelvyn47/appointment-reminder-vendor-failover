@@ -1,0 +1,1 @@
+"""Appointment notification example package."""
